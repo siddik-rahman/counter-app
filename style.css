@@ -1,0 +1,60 @@
+ 
+ /* Style the body  */
+ 
+ body {
+   margin:0;
+   padding:0;
+   box-sizing:border-box;
+   background: hsl(206, 92%, 94%);
+   display:flex;
+   justify-content:center;
+   align-items:center; 
+   min-height:100vh;
+
+}
+
+/* Style the container */
+.container {
+        text-align:center;
+        background-color:white;
+        padding:2rem;
+        border-radius:0.25rem;
+        box-shadow:0 4px 6px -1px rgba(0,0,0,0.1),
+        0 2px 4px -1px rgba(0,0,0,0.06);
+}
+
+/* Style the heading */
+.container h1 {
+    font-size:2rem;
+    margin-bottom:0.5rem;
+    color: black;
+ 
+}
+
+/* Style  the value */
+
+#value {
+    font-size:3rem;
+    font-weight:900;
+    margin-bottom:1rem;
+    color:blue;
+}
+
+/* Style the button container */
+
+.btn {
+    text-transform:capitalize;
+    display:inline-block;
+    letter-spacing:1px;
+    margin-bottom:0.70rem;
+    font-size:0.85rem;
+    background:chocolate;
+    padding:0.4rem 0.8rem;
+    border-radius:0.25rem;
+    border:none;
+    cursor:pointer;
+    color:white;
+    outline:none;
+    margin:0.2rem;
+}
+
